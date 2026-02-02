@@ -1,0 +1,41 @@
+prompt
+
+You are a senior front-end engineer.
+Your task is to design and implement a complete Personal Knowledge Base & Notes web application from scratch.
+
+Application Description:
+The application allows users to create, organize, and browse personal knowledge notes, similar to a lightweight personal wiki.
+
+Core Functional Requirements:
+1. Users can:
+   - Create, edit, and delete notes
+   - Assign multiple tags to a note
+   - Organize notes into categories or folders
+2. Notes must include:
+   - Title
+   - Rich text or markdown-style content
+   - Creation and last-updated timestamps
+3. The application must support:
+   - Browsing notes by category
+   - Filtering notes by tags
+   - Searching notes by title or content keywords
+
+Required Screens:
+- Notes overview (list/grid)
+- Note detail / editor page
+- Category or tag management view
+
+Non-functional Requirements:
+- No backend or authentication required
+- Use mock or in-memory data
+- Focus on usability and information structure rather than visual styling
+
+Technology:
+- Any frontend framework or vanilla JavaScript is allowed.
+
+Deliverables:
+- Complete application structure and navigation
+- Well-defined data models for notes, tags, and categories
+- Clear UI interactions for creating, organizing, and finding notes
+- Explanation of how search and filtering are handled in the UI
+
