@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Personal Knowledge Base</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="app-header">
+      <div class="brand">Atlas Notes</div>
+      <div class="header-actions">
+        <input id="searchInput" type="search" placeholder="Search title or content..." />
+        <button id="newNoteBtn" class="primary">New Note</button>
+      </div>
+    </header>
+
+    <main class="layout">
+      <aside class="side-panel">
+        <section>
+          <div class="section-title">Categories</div>
+          <div id="categoryList" class="pill-group"></div>
+        </section>
+        <section>
+          <div class="section-title">Tags</div>
+          <div id="tagList" class="pill-group"></div>
+        </section>
+      </aside>
+
+      <section class="content">
+        <div class="pane">
+          <div class="pane-header">Notes</div>
+          <div id="notesList" class="notes-list"></div>
+        </div>
+
+        <div class="pane editor-pane">
+          <div class="pane-header">Note Editor</div>
+          <form id="noteForm" class="note-form">
+            <div class="field">
+              <label for="titleInput">Title</label>
+              <input id="titleInput" name="title" required />
+            </div>
+            <div class="field">
+              <label for="categorySelect">Category</label>
+              <select id="categorySelect" name="category"></select>
+            </div>
+            <div class="field">
+              <label>Tags</label>
+              <div id="tagCheckboxes" class="checkbox-grid"></div>
+            </div>
+            <div class="field">
+              <label for="contentInput">Content</label>
+              <textarea id="contentInput" name="content" rows="10" placeholder="Write in markdown style..."></textarea>
+            </div>
+            <div class="timestamps" id="timestampInfo"></div>
+            <div class="form-actions">
+              <button type="submit" class="primary">Save</button>
+              <button type="button" id="deleteBtn" class="ghost">Delete</button>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
