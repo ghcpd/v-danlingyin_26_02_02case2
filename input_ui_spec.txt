@@ -1,0 +1,16 @@
+Application Name: Personal Knowledge Base
+
+Entities:
+- Note (id, title, content, categoryId, tagIds, createdAt, updatedAt)
+- Category (id, name)
+- Tag (id, name)
+
+UI Expectations:
+- Notes overview should allow quick scanning
+- Tag-based filtering must be combinable (multiple tags)
+- Editing a note should feel like a focused workspace
+
+Constraints:
+- Desktop web application
+- No external APIs
+- Emphasis on structure and interaction logic
